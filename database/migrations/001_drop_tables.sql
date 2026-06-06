@@ -1,0 +1,10 @@
+USE petmatch;
+
+DROP TABLE IF EXISTS appointments;
+DROP TABLE IF EXISTS chat_messages;
+DROP TABLE IF EXISTS chats;
+DROP TABLE IF EXISTS matches;
+DROP TABLE IF EXISTS pet_socialized;
+DROP TABLE IF EXISTS pet_temperaments;
+DROP TABLE IF EXISTS pets;
+DROP TABLE IF EXISTS users;

@@ -1,0 +1,6 @@
+{
+  "name": "PetMatch",
+  "description": "Tinder de adoção de cachorros e gatos. Encontre seu melhor amigo com base na sua personalidade, aplique filtros de porte, temperamento e idade, converse no chat com protetores e agende visitas diretamente pelo app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
